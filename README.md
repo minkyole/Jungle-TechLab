@@ -1,15 +1,10 @@
-# Jungle TechLab — 15주 C++ 게임 엔진 개발
+# Jungle TechLab — C++ 게임 엔진 개발
 
-정글 게임테크랩에서 15주 동안 **매주 새로운 팀**과 C++ / DirectX 11 기반 게임 엔진을 만들며
+정글 게임테크랩에서 **매주 새로운 팀**과 C++ / DirectX 11 기반 게임 엔진을 만들며
 렌더링, 에디터, 최적화, 스크립팅, 애니메이션, 파티클, 물리, 지형을 구현했습니다.
 
 - 매주 다른 팀원의 코드베이스에 합류해 기능을 설계하고 통합했습니다.
 - 각 주차 레포는 원본 팀 레포를 포트폴리오용으로 미러링했고, 최종 제출본에 `v1.0` 태그를 달았습니다.
-
-## 에픽 프로젝트: Macaw (Week 15)
-
-<!-- TODO: 대표 GIF와 한 줄 소개 (팀과 상의 후 작성) -->
-[week15-Macaw](https://github.com/minkyole/week15-Macaw) · [상세](docs/week15.md)
 
 ## 주차별 프로젝트
 
@@ -29,7 +24,6 @@
 | 12 | 파티클 시스템 | 이미터 인스턴스/모듈, 파티클 LOD, 메시 이미터, 쇼케이스 씬 | [repo](https://github.com/minkyole/TechLabWeek12-Team4) · [상세](docs/week12.md) |
 | 13 | 물리 (PhysX) | Physics Asset 에디터, 물리 디버그 드로우, PhysX 씬 쿼리 | [repo](https://github.com/minkyole/Jungle-week13) · [v1.0](https://github.com/minkyole/Jungle-week13/releases/tag/v1.0) · [상세](docs/week13.md) |
 | 14 | 지형 | 하이트맵 로더, 청크 렌더링, Geomipmapping LOD + Stitching, 쿼드트리 컬링 | [repo](https://github.com/minkyole/Jungle-week14) · [v1.0](https://github.com/minkyole/Jungle-week14/releases/tag/v1.0) · [상세](docs/week14.md) |
-| 15 | Macaw 엔진 (에픽) | *(팀과 상의 후 작성)* | [repo](https://github.com/minkyole/week15-Macaw) · [상세](docs/week15.md) |
 
 ## 기술 스택
 
