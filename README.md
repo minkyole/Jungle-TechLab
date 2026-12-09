@@ -22,7 +22,7 @@
 크래프톤 정글 게임테크랩 4기에서 **매주 새로운 팀**과 C++ / DirectX 11 기반 게임 엔진을 만들었습니다.
 매주 다른 팀원의 코드베이스에 합류해서, 렌더링 · 에디터 · 최적화 · 스크립팅 · 애니메이션 · 파티클 · 물리 · 지형 기능을 설계하고 통합했습니다.
 
-> 💡 각 주차 레포는 원본 팀 레포를 포트폴리오용으로 미러링했습니다. 커밋 수는 merge 커밋을 뺀 내 커밋입니다.
+> 💡 각 주차 레포는 원본 팀 레포를 포트폴리오용으로 미러링했습니다.
 
 ## 🏆 분야별 하이라이트
 
@@ -89,22 +89,22 @@
 
 ## 🗓️ 주차별 프로젝트
 
-| 주차 | 주제 | 내가 맡은 대표 기능 | 내 커밋 | 바로가기 |
-|:---:|---|---|:---:|---|
-| **01** | 🐸 FrogEgg Merge (2D 물리 합성 게임) | 합성 · 스코어 로직, 게임패드 입력, 오디오 | 16 | [레포](https://github.com/minkyole/Jungle-week1) · [v1.0](https://github.com/minkyole/Jungle-week1/releases/tag/v1.0) |
-| **02** | 🧊 기본 도형 · 에디터 | Cube · Plane · Sphere, AABB 피킹, 기즈모, 아웃라이너 | 17 | [레포](https://github.com/minkyole/Jungle-week2) · [v1.0](https://github.com/minkyole/Jungle-week2/releases/tag/v1.0) |
-| **03** | 🧱 엔진 기반 시스템 | FName, 그리드, ini 설정, UUID 빌보드, ShowFlag | 24 | [레포](https://github.com/minkyole/Jungle-week3) · [v1.0](https://github.com/minkyole/Jungle-week3/releases/tag/v1.0) |
-| **04** | 📦 OBJ 임포트 · UObject 순회 | OBJ / MTL 파서, TObjectIterator, 로딩 이미지 | 18 | [레포](https://github.com/minkyole/Jungle-week4) · [v1.0](https://github.com/minkyole/Jungle-week4/releases/tag/v1.0) |
-| **05** | ⚡ 렌더링 최적화 | BVH 피킹 · 절두체 컬링, HZB 오클루전 컬링, 캐시 | 26 | [레포](https://github.com/minkyole/Jungle-week5) · [v1.0](https://github.com/minkyole/Jungle-week5/releases/tag/v1.0) |
-| **06** | 🏗️ 엔진 구조 · 컴포넌트 | UWorld / ULevel, UEditorEngine, PIE, 계층 직렬화 | 20 | [레포](https://github.com/minkyole/Jungle-week6) · [v1.0](https://github.com/minkyole/Jungle-week6/releases/tag/v1.0) |
-| **07** | 💡 라이팅 | Uber Shader, Lambert / Gouraud, Point Light, 노멀맵 | 18 | [레포](https://github.com/minkyole/Jungle-week7) · [v1.0](https://github.com/minkyole/Jungle-week7/releases/tag/v1.0) |
-| **08** | 🌑 그림자 | Spot 섀도우맵, PCF / PCSS, CSM 필터링 | 17 | [레포](https://github.com/minkyole/Jungle-week8) · [v1.0](https://github.com/minkyole/Jungle-week8/releases/tag/v1.0) |
-| **09** | 📜 스크립팅 · 게임 제작 | Lua + Hot Reload, 시퀀서 에디터, 게임 UI | **56** | [레포](https://github.com/minkyole/Jungle-week9) · [v1.0](https://github.com/minkyole/Jungle-week9/releases/tag/v1.0) |
-| **10** | 🎯 데칼 | DBuffer 데칼, Projected Decal, 데칼 노멀 | 14 | [레포](https://github.com/minkyole/Jungle-week10) · [v1.0](https://github.com/minkyole/Jungle-week10/releases/tag/v1.0) |
-| **11** | 🦴 스켈레탈 애니메이션 | GPU 스키닝, 시퀀스 뷰어, Anim Notify | 25 | [레포](https://github.com/minkyole/TechLabWeek11-Team4) · [문서](docs/week11.md) |
-| **12** | ✨ 파티클 시스템 | 이미터 인스턴스 · 모듈, 파티클 LOD, 메시 이미터 | 40 | [레포](https://github.com/minkyole/TechLabWeek12-Team4) · [문서](docs/week12.md) |
-| **13** | 🧲 물리 (PhysX) | Physics Asset 에디터, 디버그 드로우, 씬 쿼리 | 26 | [레포](https://github.com/minkyole/Jungle-week13) · [v1.0](https://github.com/minkyole/Jungle-week13/releases/tag/v1.0) |
-| **14** | ⛰️ 지형 | 하이트맵, 청크 렌더링, Geomipmapping + Stitching | 18 | [레포](https://github.com/minkyole/Jungle-week14) · [v1.0](https://github.com/minkyole/Jungle-week14/releases/tag/v1.0) |
+| 주차 | 주제 | 내가 맡은 대표 기능 | 레포 | 태그 / 문서 |
+|:---:|---|---|:---:|:---:|
+| **01** | 🐸 FrogEgg Merge (2D 물리 합성 게임) | 합성 · 스코어 로직, 게임패드 입력, 오디오 | [레포](https://github.com/minkyole/Jungle-week1) | [v1.0](https://github.com/minkyole/Jungle-week1/releases/tag/v1.0) |
+| **02** | 🧊 기본 도형 · 에디터 | Cube · Plane · Sphere, AABB 피킹, 기즈모, 아웃라이너 | [레포](https://github.com/minkyole/Jungle-week2) | [v1.0](https://github.com/minkyole/Jungle-week2/releases/tag/v1.0) |
+| **03** | 🧱 엔진 기반 시스템 | FName, 그리드, ini 설정, UUID 빌보드, ShowFlag | [레포](https://github.com/minkyole/Jungle-week3) | [v1.0](https://github.com/minkyole/Jungle-week3/releases/tag/v1.0) |
+| **04** | 📦 OBJ 임포트 · UObject 순회 | OBJ / MTL 파서, TObjectIterator, 로딩 이미지 | [레포](https://github.com/minkyole/Jungle-week4) | [v1.0](https://github.com/minkyole/Jungle-week4/releases/tag/v1.0) |
+| **05** | ⚡ 렌더링 최적화 | BVH 피킹 · 절두체 컬링, HZB 오클루전 컬링, 캐시 | [레포](https://github.com/minkyole/Jungle-week5) | [v1.0](https://github.com/minkyole/Jungle-week5/releases/tag/v1.0) |
+| **06** | 🏗️ 엔진 구조 · 컴포넌트 | UWorld / ULevel, UEditorEngine, PIE, 계층 직렬화 | [레포](https://github.com/minkyole/Jungle-week6) | [v1.0](https://github.com/minkyole/Jungle-week6/releases/tag/v1.0) |
+| **07** | 💡 라이팅 | Uber Shader, Lambert / Gouraud, Point Light, 노멀맵 | [레포](https://github.com/minkyole/Jungle-week7) | [v1.0](https://github.com/minkyole/Jungle-week7/releases/tag/v1.0) |
+| **08** | 🌑 그림자 | Spot 섀도우맵, PCF / PCSS, CSM 필터링 | [레포](https://github.com/minkyole/Jungle-week8) | [v1.0](https://github.com/minkyole/Jungle-week8/releases/tag/v1.0) |
+| **09** | 📜 스크립팅 · 게임 제작 | Lua + Hot Reload, 시퀀서 에디터, 게임 UI | [레포](https://github.com/minkyole/Jungle-week9) | [v1.0](https://github.com/minkyole/Jungle-week9/releases/tag/v1.0) |
+| **10** | 🎯 데칼 | DBuffer 데칼, Projected Decal, 데칼 노멀 | [레포](https://github.com/minkyole/Jungle-week10) | [v1.0](https://github.com/minkyole/Jungle-week10/releases/tag/v1.0) |
+| **11** | 🦴 스켈레탈 애니메이션 | GPU 스키닝, 시퀀스 뷰어, Anim Notify | [레포](https://github.com/minkyole/TechLabWeek11-Team4) | [문서](docs/week11.md) |
+| **12** | ✨ 파티클 시스템 | 이미터 인스턴스 · 모듈, 파티클 LOD, 메시 이미터 | [레포](https://github.com/minkyole/TechLabWeek12-Team4) | [문서](docs/week12.md) |
+| **13** | 🧲 물리 (PhysX) | Physics Asset 에디터, 디버그 드로우, 씬 쿼리 | [레포](https://github.com/minkyole/Jungle-week13) | [v1.0](https://github.com/minkyole/Jungle-week13/releases/tag/v1.0) |
+| **14** | ⛰️ 지형 | 하이트맵, 청크 렌더링, Geomipmapping + Stitching | [레포](https://github.com/minkyole/Jungle-week14) | [v1.0](https://github.com/minkyole/Jungle-week14/releases/tag/v1.0) |
 
 > 각 레포 README에 내가 맡은 기능, 동작 흐름, 빌드 방법을 정리했습니다. `v1.0`은 최종 제출본입니다.
 
