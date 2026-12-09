@@ -35,14 +35,14 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[UParticleSystem 에셋] --> B[카메라 거리로 LOD 선택]
-    B --> C[이미터 인스턴스 Tick]
+    A[UParticleSystem<br/>에셋] --> B[카메라 거리로<br/>LOD 선택]
+    B --> C[이미터<br/>인스턴스 Tick]
     C --> D[Spawn 모듈<br/>Rate · Burst]
     C --> E[Update 모듈]
-    D --> F[메모리 블록에 파티클 기록]
+    D --> F[메모리 블록에<br/>파티클 기록]
     E --> F
     F --> G[DynamicEmitterData]
-    G --> H[SceneProxy → Sprite · Mesh 그리기]
+    G --> H[SceneProxy →<br/>Sprite · Mesh<br/>그리기]
 ```
 
 ## 🚀 빌드 및 실행

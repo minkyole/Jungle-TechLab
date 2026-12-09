@@ -35,12 +35,12 @@ FBX 스켈레탈 메시를 GPU로 스키닝하고, 애니메이션을 확인 · 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[애니메이션 클립] --> B[현재 시간 포즈 샘플링]
+    A[애니메이션<br/>클립] --> B[현재 시간 포즈<br/>샘플링]
     B --> C[ApplyPose<br/>본 행렬 계산]
-    C --> D[본 행렬 상수 버퍼]
-    D --> E[정점 셰이더 GPU 스키닝]
-    B --> F[Notify 구간 검사]
-    F --> G[Notify 발동 · NotifyState Begin/End]
+    C --> D[본 행렬 상수<br/>버퍼]
+    D --> E[정점 셰이더<br/>GPU 스키닝]
+    B --> F[Notify 구간<br/>검사]
+    F --> G[Notify 발동 ·<br/>NotifyState<br/>Begin/End]
 ```
 
 ## 🚀 빌드 및 실행
