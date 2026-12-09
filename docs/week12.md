@@ -34,7 +34,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[UParticleSystem 에셋] --> B[카메라 거리로 LOD 선택]
     B --> C[이미터 인스턴스 Tick]
     C --> D[Spawn 모듈<br/>Rate · Burst]
