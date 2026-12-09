@@ -11,7 +11,7 @@
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 ![PhysX](https://img.shields.io/badge/PhysX-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
 
-`14주` · `매주 새로운 팀` · `내 커밋 335개`
+`14주` · `매주 새로운 팀`
 
 </div>
 
