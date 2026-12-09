@@ -33,6 +33,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[UParticleSystem 에셋] --> B[카메라 거리로 LOD 선택]
     B --> C[이미터 인스턴스 Tick]

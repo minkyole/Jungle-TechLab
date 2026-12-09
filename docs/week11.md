@@ -33,6 +33,7 @@ FBX 스켈레탈 메시를 GPU로 스키닝하고, 애니메이션을 확인 · 
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[애니메이션 클립] --> B[현재 시간 포즈 샘플링]
     B --> C[ApplyPose<br/>본 행렬 계산]
