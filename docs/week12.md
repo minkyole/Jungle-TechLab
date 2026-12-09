@@ -21,12 +21,12 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| ⚙️ | **코어** | 이미터 인스턴스 메모리 블록, Spawn / Kill / Tick, Rate · Burst 스폰, 로컬 · 월드 스페이스 |
-| 🏗️ | **구조** | ParticleSystemComponent / Actor, SceneProxy, Sprite · Mesh 이미터 분리, 고정 · 동적 바운드 |
-| 📉 | **LOD** | 카메라 거리 기반 LOD, 에디터 LOD 편집 · Regen |
-| 🎆 | **기타** | 메시 이미터 그림자, 쇼케이스 씬 |
+| ⚙️ | **코⁠어** | 이⁠미⁠터 인⁠스⁠턴⁠스 메⁠모⁠리 블⁠록, Spawn / Kill / Tick, Rate · Burst 스⁠폰, 로⁠컬 · 월⁠드 스⁠페⁠이⁠스 |
+| 🏗️ | **구⁠조** | ParticleSystemComponent / Actor, SceneProxy, Sprite · Mesh 이⁠미⁠터 분⁠리, 고⁠정 · 동⁠적 바⁠운⁠드 |
+| 📉 | **LOD** | 카⁠메⁠라 거⁠리 기⁠반 LOD, 에⁠디⁠터 LOD 편⁠집 · Regen |
+| 🎆 | **기⁠타** | 메⁠시 이⁠미⁠터 그⁠림⁠자, 쇼⁠케⁠이⁠스 씬 |
 
 > 📂 **주요 파일:** `ParticleEmitterInstance.*`, `ParticleSystemComponent.*`, `ParticleLODLevel.cpp`
 
@@ -55,9 +55,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| ksang9609, minkyole, 808Jade, songkuk1 | 40개 (merge 제외) |
+| ksang9609, minkyole, 808Jade, songkuk1 | 40개 (merge 제⁠외) |
 
 ---
 

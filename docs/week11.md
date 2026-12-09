@@ -22,11 +22,11 @@ FBX 스켈레탈 메시를 GPU로 스키닝하고, 애니메이션을 확인 · 
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🦴 | **스키닝** | `ApplyPose`, GPU 스키닝 |
-| 🎞️ | **뷰어** | 애니메이션 시퀀스 뷰어(타임라인 · 스크럽 · 재생 속도), HDR + ToneMap, Bone Weight Heatmap |
-| 🔔 | **Anim Notify** | Notify / NotifyState, `.notify` 저장 · 로드, 뷰어 편집 · 미리보기, Lua 시연 |
+| 🦴 | **스⁠키⁠닝** | `ApplyPose`, GPU 스⁠키⁠닝 |
+| 🎞️ | **뷰⁠어** | 애⁠니⁠메⁠이⁠션 시⁠퀀⁠스 뷰⁠어(타⁠임⁠라⁠인 · 스⁠크⁠럽 · 재⁠생 속⁠도), HDR + ToneMap, Bone Weight Heatmap |
+| 🔔 | **Anim Notify** | Notify / NotifyState, `.notify` 저⁠장 · 로⁠드, 뷰⁠어 편⁠집 · 미⁠리⁠보⁠기, Lua 시⁠연 |
 
 > 📂 **주요 파일:** `SkeletalMeshViewerPanel.*`, `SkinnedMeshComponent.*`, `AnimNotify.h`
 
@@ -53,9 +53,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| tiresomenist, ksang9609, taehun01, minkyole | 25개 (merge 제외) |
+| tiresomenist, ksang9609, taehun01, minkyole | 25개 (merge 제⁠외) |
 
 ---
 
